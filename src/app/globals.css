@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Roboto+Slab:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --sea: #102c3b;
+  --sea-deep: #081c29;
+  --paper: #f4e8c9;
+  --paper-light: #fff8e8;
+  --ink: #26323a;
+  --red: #b83b32;
+  --gold: #d7ad59;
+}
+
+* { box-sizing: border-box; }
+
+html { min-height: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--paper-light);
+  background:
+    radial-gradient(ellipse at 50% 15%, rgba(39, 91, 105, .55), transparent 48%),
+    linear-gradient(145deg, #173b4a 0%, var(--sea) 48%, var(--sea-deep) 100%);
+  font-family: "Roboto Slab", Georgia, serif;
+}
+
+button, input { font: inherit; }
+
+.page-shell {
+  min-height: 100vh;
+  padding: 148px 22px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-shell::before,
+.page-shell::after {
+  content: "";
+  position: fixed;
+  pointer-events: none;
+  opacity: .12;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 460px;
+  height: 460px;
+}
+
+.page-shell::before { left: -300px; top: 25%; }
+.page-shell::after { right: -330px; bottom: -180px; width: 560px; height: 560px; }
+
+.topbar {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px 13px;
+  background: rgba(6, 24, 35, .94);
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
+  backdrop-filter: blur(12px);
+}
+
+.topbar h1 {
+  margin: -4px 0 -8px;
+  color: #f7e9c6;
+  font-family: "Pirata One", Georgia, serif;
+  font-size: clamp(3.1rem, 7vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 1;
+  text-shadow: 3px 3px 0 #8d2f29, 5px 5px 0 rgba(0, 0, 0, .38);
+}
+
+.brand-mark {
+  color: var(--gold);
+  font-size: 17px;
+  line-height: 1;
+}
+
+.topbar p {
+  margin: 9px 0 0;
+  color: #d5c6a4;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.main-content {
+  position: relative;
+  z-index: 1;
+  width: min(760px, 100%);
+  margin: 0 auto;
+}
+
+.intro { text-align: center; margin-bottom: 34px; }
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.intro h2 {
+  margin: 10px 0 9px;
+  color: #fff3d9;
+  font-family: "Pirata One", Georgia, serif;
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: .5px;
+}
+
+.intro p {
+  max-width: 560px;
+  margin: 0 auto;
+  color: #c4d0ce;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.search-area { position: relative; }
+
+.search-area label {
+  display: block;
+  margin: 0 0 10px 4px;
+  color: #f4e8c9;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 0 17px;
+  background: var(--paper-light);
+  border: 2px solid var(--gold);
+  border-radius: 9px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .2);
+}
+
+.search-icon { color: #8b7960; font-size: 28px; line-height: 1; transform: rotate(-15deg); }
+
+.search-box input {
+  width: 100%;
+  min-width: 0;
+  padding: 16px 0;
+  border: 0;
+  outline: 0;
+  color: var(--ink);
+  background: transparent;
+  font-size: 14px;
+}
+
+.search-box input::placeholder { color: #958b7a; }
+
+.clear-button {
+  border: 0;
+  color: #746957;
+  background: transparent;
+  cursor: pointer;
+  font-size: 25px;
+}
+
+.search-hint {
+  margin: 10px 4px 0;
+  color: #aabbb9;
+  font-size: 11px;
+}
+
+.results-panel {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  overflow: hidden;
+  background: #fff8e8;
+  border: 1px solid #d2b36f;
+  border-radius: 9px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, .3);
+}
+
+.results-heading {
+  padding: 11px 16px 8px;
+  color: #927b51;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.result-option {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto 18px;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  color: var(--ink);
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid rgba(120, 94, 48, .14);
+  cursor: pointer;
+}
+
+.result-option:hover { background: #f0e2c1; }
+.result-name { font-size: 13px; font-weight: 800; }
+.result-meta { color: #887b65; font-size: 10px; }
+.result-arrow { color: var(--red); font-size: 18px; }
+.empty-results { padding: 20px 16px; color: #665d4e; font-size: 13px; }
+
+.empty-state {
+  margin: 42px auto 24px;
+  text-align: center;
+  color: #d9d5c3;
+}
+
+.compass {
+  margin: 0 auto 10px;
+  color: var(--gold);
+  font-size: 42px;
+  opacity: .85;
+}
+
+.empty-state p { margin: 0 0 5px; font-family: "Pirata One", Georgia, serif; font-size: 25px; }
+.empty-state span { color: #aabbb9; font-size: 11px; }
+
+.character-card {
+  margin-top: 28px;
+  padding: 25px;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(193, 155, 83, .13), transparent 35%),
+    repeating-linear-gradient(0deg, rgba(99, 76, 40, .025) 0, rgba(99, 76, 40, .025) 1px, transparent 1px, transparent 4px),
+    var(--paper);
+  border: 2px solid #c7a45d;
+  border-radius: 5px;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, .3);
+}
+
+.card-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  color: #927544;
+  border-bottom: 1px solid rgba(90, 69, 39, .25);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.character-id { color: #a18c67; }
+
+.character-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 23px 0;
+}
+
+.wanted-stamp {
+  flex: 0 0 66px;
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-content: center;
+  color: #9d342c;
+  border: 2px solid #9d342c;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  transform: rotate(-12deg);
+}
+
+.wanted-stamp span { font-size: 18px; }
+.character-heading h3 { margin: 0 0 5px; font-family: "Pirata One", Georgia, serif; font-size: clamp(2rem, 5vw, 2.7rem); font-weight: 400; }
+.character-heading p { margin: 0; color: #786b56; font-size: 11px; line-height: 1.5; }
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid rgba(90, 69, 39, .25);
+  border-left: 1px solid rgba(90, 69, 39, .18);
+}
+
+.detail {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 13px 14px;
+  border-right: 1px solid rgba(90, 69, 39, .18);
+  border-bottom: 1px solid rgba(90, 69, 39, .18);
+}
+
+.detail-label { color: #987b49; font-size: 9px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+.detail-value { overflow-wrap: anywhere; color: #30363a; font-size: 12px; font-weight: 600; line-height: 1.5; }
+
+.back-button {
+  margin-top: 18px;
+  padding: 10px 15px;
+  color: #fff3d9;
+  background: #9f352e;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+  transition: background .2s, transform .2s;
+}
+
+.back-button:hover { background: #7f2924; transform: translateY(-1px); }
+
+.database-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 36px;
+  color: #aabbb9;
+  font-size: 10px;
+  letter-spacing: .4px;
+}
+
+.note-dot { width: 7px; height: 7px; border-radius: 50%; background: #7dbb8b; box-shadow: 0 0 8px rgba(125, 187, 139, .6); }
+
+.footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  width: min(980px, 100%);
+  margin: 72px auto 0;
+  padding-top: 15px;
+  color: #789196;
+  border-top: 1px solid rgba(215, 173, 89, .22);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 560px) {
+  .page-shell { padding: 137px 15px 24px; }
+  .topbar { min-height: 103px; }
+  .intro { margin-bottom: 27px; }
+  .intro p { font-size: 12px; }
+  .character-card { padding: 17px; }
+  .card-topline { font-size: 8px; }
+  .details-grid { grid-template-columns: 1fr; }
+  .detail { padding: 11px 12px; }
+  .result-option { grid-template-columns: 1fr 18px; }
+  .result-meta { grid-column: 1; grid-row: 2; }
+  .result-arrow { grid-column: 2; grid-row: 1 / span 2; }
+  .footer { margin-top: 52px; font-size: 8px; }
+}

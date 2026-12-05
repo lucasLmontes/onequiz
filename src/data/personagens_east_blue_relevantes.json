@@ -1,0 +1,1349 @@
+[
+  {
+    "id": 1,
+    "nome": "Gol D. Roger",
+    "raca": "Humano",
+    "altura": 274,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Roger"
+    ],
+    "recompensa": 5564800000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Morto",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 3,
+    "nome": "Benn Beckman",
+    "raca": "Humano",
+    "altura": 206,
+    "origem": "North Blue",
+    "afiliacao": [
+      "Piratas do Ruivo"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 4,
+    "nome": "Yasopp",
+    "raca": "Humano",
+    "altura": 183,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Ruivo"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 5,
+    "nome": "Shanks",
+    "raca": "Humano",
+    "altura": 199,
+    "origem": "West Blue",
+    "afiliacao": [
+      "Piratas do Ruivo",
+      "Piratas do Roger (ex-membro)"
+    ],
+    "recompensa": 4048900000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 6,
+    "nome": "Lucky Roux",
+    "raca": "Humano",
+    "altura": 241,
+    "origem": "South Blue",
+    "afiliacao": [
+      "Piratas do Ruivo"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 7,
+    "nome": "Monkey D. Luffy",
+    "raca": "Humano",
+    "altura": 174,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Chapéu de Palha"
+    ],
+    "recompensa": 3000000000,
+    "akuma_no_mi": "Hito Hito no Mi, Modelo: Nika",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 13,
+    "nome": "Makino",
+    "raca": "Humano",
+    "altura": 166,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Partys Bar"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 14,
+    "nome": "Higuma",
+    "raca": "Humano",
+    "altura": 190,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Bandidos de Higuma"
+    ],
+    "recompensa": 8000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Morto",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 17,
+    "nome": "Woop Slap",
+    "raca": "Humano",
+    "altura": null,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Foosha"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 18,
+    "nome": "Senhor da Costa",
+    "raca": "Rei dos Mares",
+    "altura": null,
+    "origem": "East Blue",
+    "afiliacao": [],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 1
+    }
+  },
+  {
+    "id": 19,
+    "nome": "Alvida",
+    "raca": "Humano",
+    "altura": 198,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Cross Guild",
+      "Piratas Buggy"
+    ],
+    "recompensa": 5000000,
+    "akuma_no_mi": "Sube Sube no Mi",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 2
+    }
+  },
+  {
+    "id": 21,
+    "nome": "Koby",
+    "raca": "Humano",
+    "altura": 167,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha",
+      "SWORD"
+    ],
+    "recompensa": 500000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 2
+    }
+  },
+  {
+    "id": 24,
+    "nome": "Roronoa Zoro",
+    "raca": "Humano",
+    "altura": 181,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Chapéu de Palha"
+    ],
+    "recompensa": 1111000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 3
+    }
+  },
+  {
+    "id": 25,
+    "nome": "Helmeppo",
+    "raca": "Humano",
+    "altura": 179,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha",
+      "SWORD"
+    ],
+    "recompensa": 100000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 3
+    }
+  },
+  {
+    "id": 26,
+    "nome": "Rika",
+    "raca": "Humano",
+    "altura": null,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Shells Town"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 3
+    }
+  },
+  {
+    "id": 28,
+    "nome": "Morgan",
+    "raca": "Humano",
+    "altura": 285,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha (ex-membro)"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 4
+    }
+  },
+  {
+    "id": 32,
+    "nome": "Shimotsuki Koushirou",
+    "raca": "Humano",
+    "altura": 184,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Dojo Isshin",
+      "Família Shimotsuki"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 5
+    }
+  },
+  {
+    "id": 33,
+    "nome": "Shimotsuki Kuina",
+    "raca": "Humano",
+    "altura": 150,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Dojo Isshin",
+      "Família Shimotsuki"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Morto",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Romance Dawn",
+      "capitulo": 5
+    }
+  },
+  {
+    "id": 35,
+    "nome": "Nami",
+    "raca": "Humano",
+    "altura": 170,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Chapéu de Palha"
+    ],
+    "recompensa": 366000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 8
+    }
+  },
+  {
+    "id": 38,
+    "nome": "Buggy",
+    "raca": "Humano",
+    "altura": 192,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Cross Guild",
+      "Piratas Buggy",
+      "Piratas do Roger (ex-membro)"
+    ],
+    "recompensa": 3189000000,
+    "akuma_no_mi": "Bara Bara no Mi",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 9
+    }
+  },
+  {
+    "id": 40,
+    "nome": "Cabaji",
+    "raca": "Humano",
+    "altura": 208,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Cross Guild",
+      "Piratas Buggy"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 9
+    }
+  },
+  {
+    "id": 41,
+    "nome": "Mohji",
+    "raca": "Humano",
+    "altura": 197,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Cross Guild",
+      "Piratas Buggy"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 9
+    }
+  },
+  {
+    "id": 42,
+    "nome": "Richie",
+    "raca": "Leão",
+    "altura": 200,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Cross Guild",
+      "Piratas Buggy"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 9
+    }
+  },
+  {
+    "id": 45,
+    "nome": "Boodle",
+    "raca": "Humano",
+    "altura": 172,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Orange Town"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 12
+    }
+  },
+  {
+    "id": 46,
+    "nome": "Chouchou",
+    "raca": "Cão",
+    "altura": 40,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Orange Town"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 12
+    }
+  },
+  {
+    "id": 49,
+    "nome": "Silvers Rayleigh",
+    "raca": "Humano",
+    "altura": 188,
+    "origem": null,
+    "afiliacao": [
+      "Piratas do Roger (ex-membro)"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 19
+    }
+  },
+  {
+    "id": 50,
+    "nome": "Scopper Gaban",
+    "raca": "Humano",
+    "altura": null,
+    "origem": null,
+    "afiliacao": [
+      "Piratas do Roger (ex-membro)"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Orange Town",
+      "capitulo": 19
+    }
+  },
+  {
+    "id": 52,
+    "nome": "Gaimon",
+    "raca": "Humano",
+    "altura": 130,
+    "origem": "East Blue",
+    "afiliacao": [],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 22
+    }
+  },
+  {
+    "id": 56,
+    "nome": "Kaya",
+    "raca": "Humano",
+    "altura": 169,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Syrup"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 23
+    }
+  },
+  {
+    "id": 57,
+    "nome": "Kuro",
+    "raca": "Humano",
+    "altura": 207,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Gato Preto"
+    ],
+    "recompensa": 16000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 23
+    }
+  },
+  {
+    "id": 59,
+    "nome": "Ninjin",
+    "raca": "Humano",
+    "altura": 127,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Usopp (ex-membro)"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 23
+    }
+  },
+  {
+    "id": 60,
+    "nome": "Piiman",
+    "raca": "Humano",
+    "altura": 120,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Usopp (ex-membro)"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 23
+    }
+  },
+  {
+    "id": 61,
+    "nome": "Tamanegi",
+    "raca": "Humano",
+    "altura": 124,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Usopp (ex-membro)"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 23
+    }
+  },
+  {
+    "id": 62,
+    "nome": "Usopp",
+    "raca": "Humano",
+    "altura": 176,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Chapéu de Palha"
+    ],
+    "recompensa": 500000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 23
+    }
+  },
+  {
+    "id": 63,
+    "nome": "Merry",
+    "raca": "Humano",
+    "altura": null,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Kaya"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 24
+    }
+  },
+  {
+    "id": 64,
+    "nome": "Jango",
+    "raca": "Humano",
+    "altura": 207,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha",
+      "Piratas do Gato Preto (ex-membro)",
+      "Unidade de Hina"
+    ],
+    "recompensa": 1000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 25
+    }
+  },
+  {
+    "id": 65,
+    "nome": "Buchi",
+    "raca": "Humano",
+    "altura": 216,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Gato Preto"
+    ],
+    "recompensa": 7000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 31
+    }
+  },
+  {
+    "id": 66,
+    "nome": "Sham",
+    "raca": "Humano",
+    "altura": 201,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas do Gato Preto"
+    ],
+    "recompensa": 7000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 31
+    }
+  },
+  {
+    "id": 69,
+    "nome": "Banchina",
+    "raca": "Humano",
+    "altura": null,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Syrup"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Morto",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Vila Syrup",
+      "capitulo": 41
+    }
+  },
+  {
+    "id": 70,
+    "nome": "Johnny",
+    "raca": "Humano",
+    "altura": 186,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Caçadores de recompensas"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 42
+    }
+  },
+  {
+    "id": 71,
+    "nome": "Yosaku",
+    "raca": "Humano",
+    "altura": 185,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Caçadores de recompensas"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 42
+    }
+  },
+  {
+    "id": 73,
+    "nome": "Fullbody",
+    "raca": "Humano",
+    "altura": 184,
+    "origem": "North Blue",
+    "afiliacao": [
+      "Marinha",
+      "Unidade de Hina"
+    ],
+    "recompensa": 1000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 43
+    }
+  },
+  {
+    "id": 76,
+    "nome": "Sanji",
+    "raca": "Humano",
+    "altura": 180,
+    "origem": "North Blue",
+    "afiliacao": [
+      "Piratas do Chapéu de Palha"
+    ],
+    "recompensa": 1032000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 43
+    }
+  },
+  {
+    "id": 77,
+    "nome": "Zeff",
+    "raca": "Humano",
+    "altura": 189,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Baratie",
+      "Piratas Cozinheiros (ex-membro)"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 43
+    }
+  },
+  {
+    "id": 78,
+    "nome": "Gin",
+    "raca": "Humano",
+    "altura": 186,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas Krieg"
+    ],
+    "recompensa": 12000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 44
+    }
+  },
+  {
+    "id": 81,
+    "nome": "Patty",
+    "raca": "Humano",
+    "altura": 204,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Baratie"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 44
+    }
+  },
+  {
+    "id": 82,
+    "nome": "Don Krieg",
+    "raca": "Humano",
+    "altura": 243,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas Krieg"
+    ],
+    "recompensa": 17000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 45
+    }
+  },
+  {
+    "id": 83,
+    "nome": "Carne",
+    "raca": "Humano",
+    "altura": 171,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Baratie"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 45
+    }
+  },
+  {
+    "id": 85,
+    "nome": "Dracule Mihawk",
+    "raca": "Humano",
+    "altura": 198,
+    "origem": null,
+    "afiliacao": [
+      "Cross Guild",
+      "Shichibukai (ex-membro)"
+    ],
+    "recompensa": 3590000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 49
+    }
+  },
+  {
+    "id": 86,
+    "nome": "Pearl",
+    "raca": "Humano",
+    "altura": 239,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Piratas Krieg"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Baratie",
+      "capitulo": 54
+    }
+  },
+  {
+    "id": 91,
+    "nome": "Arlong",
+    "raca": "Homem-peixe",
+    "altura": 263,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Piratas Arlong",
+      "Piratas do Sol (ex-membro)"
+    ],
+    "recompensa": 20000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 69
+    }
+  },
+  {
+    "id": 93,
+    "nome": "Chew",
+    "raca": "Homem-peixe",
+    "altura": 257,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Piratas Arlong"
+    ],
+    "recompensa": 5500000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 69
+    }
+  },
+  {
+    "id": 94,
+    "nome": "Hatchan",
+    "raca": "Homem-peixe",
+    "altura": 220,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Takoyaki 8",
+      "Piratas Arlong (ex-membro)",
+      "Piratas do Sol (ex-membro)"
+    ],
+    "recompensa": 8000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 69
+    }
+  },
+  {
+    "id": 95,
+    "nome": "Kuroobi",
+    "raca": "Homem-peixe",
+    "altura": 252,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Piratas Arlong"
+    ],
+    "recompensa": 9000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 69
+    }
+  },
+  {
+    "id": 96,
+    "nome": "Nezumi",
+    "raca": "Humano",
+    "altura": 182,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 69
+    }
+  },
+  {
+    "id": 97,
+    "nome": "Nojiko",
+    "raca": "Humano",
+    "altura": 170,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Cocoyasi"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 70
+    }
+  },
+  {
+    "id": 98,
+    "nome": "Genzo",
+    "raca": "Humano",
+    "altura": 173,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Cocoyasi"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 71
+    }
+  },
+  {
+    "id": 101,
+    "nome": "Momoo",
+    "raca": "Vaca marinha",
+    "altura": 3600,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Piratas Arlong (ex-membro)",
+      "Piratas Caribou (ex-membro)"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 73
+    }
+  },
+  {
+    "id": 105,
+    "nome": "Bell-mère",
+    "raca": "Humano",
+    "altura": 186,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Cocoyasi",
+      "Marinha (ex-membro)"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Morto",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 77
+    }
+  },
+  {
+    "id": 106,
+    "nome": "Nako",
+    "raca": "Humano",
+    "altura": null,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Vila Cocoyasi"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 77
+    }
+  },
+  {
+    "id": 109,
+    "nome": "Bogard",
+    "raca": "Humano",
+    "altura": null,
+    "origem": null,
+    "afiliacao": [
+      "Marinha"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 92
+    }
+  },
+  {
+    "id": 110,
+    "nome": "Monkey D. Garp",
+    "raca": "Humano",
+    "altura": 287,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha"
+    ],
+    "recompensa": 3000000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento",
+      "Rei"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Arlong Park",
+      "capitulo": 92
+    }
+  },
+  {
+    "id": 112,
+    "nome": "Brannew",
+    "raca": "Humano",
+    "altura": 190,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Marinha"
+    ],
+    "recompensa": 100000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Loguetown",
+      "capitulo": 96
+    }
+  },
+  {
+    "id": 118,
+    "nome": "Tashigi",
+    "raca": "Humano",
+    "altura": 170,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Marinha",
+      "G-5"
+    ],
+    "recompensa": 100000000,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Loguetown",
+      "capitulo": 96
+    }
+  },
+  {
+    "id": 120,
+    "nome": "Ipponmatsu",
+    "raca": "Humano",
+    "altura": 157,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Loguetown"
+    ],
+    "recompensa": 0,
+    "akuma_no_mi": "Nenhuma conhecida",
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Loguetown",
+      "capitulo": 97
+    }
+  },
+  {
+    "id": 122,
+    "nome": "Smoker",
+    "raca": "Humano",
+    "altura": 209,
+    "origem": "Grand Line",
+    "afiliacao": [
+      "Marinha",
+      "G-5"
+    ],
+    "recompensa": 500000000,
+    "akuma_no_mi": "Moku Moku no Mi",
+    "haki": [
+      "Observação",
+      "Armamento"
+    ],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Loguetown",
+      "capitulo": 97
+    }
+  },
+  {
+    "id": 126,
+    "nome": "Monkey D. Dragon",
+    "raca": "Humano",
+    "altura": 256,
+    "origem": "East Blue",
+    "afiliacao": [
+      "Exército Revolucionário"
+    ],
+    "recompensa": null,
+    "akuma_no_mi": null,
+    "haki": [],
+    "status": "Vivo",
+    "estreia": {
+      "saga": "East Blue",
+      "arco": "Loguetown",
+      "capitulo": 100
+    }
+  }
+]

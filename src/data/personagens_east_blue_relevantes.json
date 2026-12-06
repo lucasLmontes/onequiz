@@ -2,6 +2,15 @@
   {
     "id": 1,
     "nome": "Gol D. Roger",
+    "alcunhas": [
+      "Rei dos Piratas"
+    ],
+    "aliases": [
+      "Gold Roger",
+      "Pirate King",
+      "King of the Pirates",
+      "Roger, o Rei dos Piratas"
+    ],
     "raca": "Humano",
     "altura": 274,
     "origem": "East Blue",
@@ -25,6 +34,11 @@
   {
     "id": 3,
     "nome": "Benn Beckman",
+    "alcunhas": [],
+    "aliases": [
+      "Ben Beckman",
+      "Benn"
+    ],
     "raca": "Humano",
     "altura": 206,
     "origem": "North Blue",
@@ -47,6 +61,13 @@
   {
     "id": 4,
     "nome": "Yasopp",
+    "alcunhas": [
+      "Chaser",
+      "Perseguidor"
+    ],
+    "aliases": [
+      "Yasop"
+    ],
     "raca": "Humano",
     "altura": 183,
     "origem": "East Blue",
@@ -68,6 +89,16 @@
   {
     "id": 5,
     "nome": "Shanks",
+    "alcunhas": [
+      "Ruivo",
+      "Shanks, o Ruivo"
+    ],
+    "aliases": [
+      "Red Hair",
+      "Red-Haired Shanks",
+      "Akagami",
+      "Akagami no Shanks"
+    ],
     "raca": "Humano",
     "altura": 199,
     "origem": "West Blue",
@@ -92,6 +123,11 @@
   {
     "id": 6,
     "nome": "Lucky Roux",
+    "alcunhas": [],
+    "aliases": [
+      "Lucky Roo",
+      "Lucky Rou"
+    ],
     "raca": "Humano",
     "altura": 241,
     "origem": "South Blue",
@@ -113,6 +149,19 @@
   {
     "id": 7,
     "nome": "Monkey D. Luffy",
+    "alcunhas": [
+      "Chapéu de Palha",
+      "Mugiwara"
+    ],
+    "aliases": [
+      "Luffy",
+      "Straw Hat",
+      "Straw Hat Luffy",
+      "Mugiwara no Luffy",
+      "Lucy",
+      "Luffytaro",
+      "Luffy-taro"
+    ],
     "raca": "Humano",
     "altura": 174,
     "origem": "East Blue",
@@ -136,6 +185,8 @@
   {
     "id": 13,
     "nome": "Makino",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 166,
     "origem": "East Blue",
@@ -155,6 +206,13 @@
   {
     "id": 14,
     "nome": "Higuma",
+    "alcunhas": [
+      "Higuma, o Urso"
+    ],
+    "aliases": [
+      "Higuma the Bear",
+      "Higuma, o Bandido da Montanha"
+    ],
     "raca": "Humano",
     "altura": 190,
     "origem": "East Blue",
@@ -174,6 +232,8 @@
   {
     "id": 17,
     "nome": "Woop Slap",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": null,
     "origem": "East Blue",
@@ -193,6 +253,14 @@
   {
     "id": 18,
     "nome": "Senhor da Costa",
+    "alcunhas": [],
+    "aliases": [
+      "Lord of the Coast",
+      "Sea King of the Coast",
+      "Rei do Litoral",
+      "Senhor do Litoral",
+      "Kinkai no Nushi"
+    ],
     "raca": "Rei dos Mares",
     "altura": null,
     "origem": "East Blue",
@@ -210,6 +278,15 @@
   {
     "id": 19,
     "nome": "Alvida",
+    "alcunhas": [
+      "Clava de Ferro",
+      "Alvida da Clava de Ferro"
+    ],
+    "aliases": [
+      "Iron Mace Alvida",
+      "Iron Mace",
+      "Alvida do Porrete de Ferro"
+    ],
     "raca": "Humano",
     "altura": 198,
     "origem": "East Blue",
@@ -230,6 +307,14 @@
   {
     "id": 21,
     "nome": "Koby",
+    "alcunhas": [
+      "Koby, o Herói"
+    ],
+    "aliases": [
+      "Coby",
+      "Koby the Hero",
+      "Coby, o Herói"
+    ],
     "raca": "Humano",
     "altura": 167,
     "origem": "East Blue",
@@ -253,6 +338,18 @@
   {
     "id": 24,
     "nome": "Roronoa Zoro",
+    "alcunhas": [
+      "Caçador de Piratas",
+      "Rei do Inferno"
+    ],
+    "aliases": [
+      "Zoro",
+      "Zolo",
+      "Pirate Hunter",
+      "King of Hell",
+      "Zorojuro",
+      "Zoro-juro"
+    ],
     "raca": "Humano",
     "altura": 181,
     "origem": "East Blue",
@@ -276,6 +373,8 @@
   {
     "id": 25,
     "nome": "Helmeppo",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 179,
     "origem": "East Blue",
@@ -299,6 +398,8 @@
   {
     "id": 26,
     "nome": "Rika",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": null,
     "origem": "East Blue",
@@ -318,6 +419,17 @@
   {
     "id": 28,
     "nome": "Morgan",
+    "alcunhas": [
+      "Mão de Machado",
+      "Morgan Mão de Machado"
+    ],
+    "aliases": [
+      "Axe-Hand Morgan",
+      "Axe Hand",
+      "Capitão Morgan",
+      "Captain Morgan",
+      "Morgan Mão de Machadinha"
+    ],
     "raca": "Humano",
     "altura": 285,
     "origem": "East Blue",
@@ -337,6 +449,13 @@
   {
     "id": 32,
     "nome": "Shimotsuki Koushirou",
+    "alcunhas": [],
+    "aliases": [
+      "Koushirou",
+      "Koshiro",
+      "Shimotsuki Koshiro",
+      "Koushiro"
+    ],
     "raca": "Humano",
     "altura": 184,
     "origem": "East Blue",
@@ -357,6 +476,10 @@
   {
     "id": 33,
     "nome": "Shimotsuki Kuina",
+    "alcunhas": [],
+    "aliases": [
+      "Kuina"
+    ],
     "raca": "Humano",
     "altura": 150,
     "origem": "East Blue",
@@ -377,6 +500,16 @@
   {
     "id": 35,
     "nome": "Nami",
+    "alcunhas": [
+      "Gata Ladra"
+    ],
+    "aliases": [
+      "Cat Burglar",
+      "Nami, a Gata Ladra",
+      "O-Nami",
+      "Onami",
+      "Dorobou Neko"
+    ],
     "raca": "Humano",
     "altura": 170,
     "origem": "East Blue",
@@ -396,6 +529,18 @@
   {
     "id": 38,
     "nome": "Buggy",
+    "alcunhas": [
+      "Buggy, o Palhaço",
+      "Palhaço das Estrelas",
+      "Palhaço Estrela",
+      "Gênio Bobo da Corte"
+    ],
+    "aliases": [
+      "Buggy the Clown",
+      "Buggy the Star Clown",
+      "Genius Jester",
+      "Baggy"
+    ],
     "raca": "Humano",
     "altura": 192,
     "origem": "Grand Line",
@@ -417,6 +562,14 @@
   {
     "id": 40,
     "nome": "Cabaji",
+    "alcunhas": [
+      "Cabaji, o Acrobata"
+    ],
+    "aliases": [
+      "Cabaji the Acrobat",
+      "Acrobat Cabaji",
+      "Kabaji"
+    ],
     "raca": "Humano",
     "altura": 208,
     "origem": "East Blue",
@@ -437,6 +590,15 @@
   {
     "id": 41,
     "nome": "Mohji",
+    "alcunhas": [
+      "Domador de Feras",
+      "Mohji, o Domador de Feras"
+    ],
+    "aliases": [
+      "Beast Tamer Mohji",
+      "Mohji the Beast Tamer",
+      "Moji"
+    ],
     "raca": "Humano",
     "altura": 197,
     "origem": "East Blue",
@@ -457,6 +619,10 @@
   {
     "id": 42,
     "nome": "Richie",
+    "alcunhas": [],
+    "aliases": [
+      "Ritchie"
+    ],
     "raca": "Leão",
     "altura": 200,
     "origem": "East Blue",
@@ -477,6 +643,11 @@
   {
     "id": 45,
     "nome": "Boodle",
+    "alcunhas": [],
+    "aliases": [
+      "Prefeito Boodle",
+      "Mayor Boodle"
+    ],
     "raca": "Humano",
     "altura": 172,
     "origem": "East Blue",
@@ -496,6 +667,11 @@
   {
     "id": 46,
     "nome": "Chouchou",
+    "alcunhas": [],
+    "aliases": [
+      "Chou Chou",
+      "Shushu"
+    ],
     "raca": "Cão",
     "altura": 40,
     "origem": "East Blue",
@@ -515,6 +691,17 @@
   {
     "id": 49,
     "nome": "Silvers Rayleigh",
+    "alcunhas": [
+      "Rei das Trevas",
+      "Mão Direita do Rei dos Piratas"
+    ],
+    "aliases": [
+      "Rayleigh",
+      "Dark King",
+      "Dark King Rayleigh",
+      "Right Hand of the Pirate King",
+      "Meiou"
+    ],
     "raca": "Humano",
     "altura": 188,
     "origem": null,
@@ -538,6 +725,18 @@
   {
     "id": 50,
     "nome": "Scopper Gaban",
+    "alcunhas": [
+      "Devorador de Montanhas",
+      "Mão Esquerda do Rei dos Piratas"
+    ],
+    "aliases": [
+      "Gaban",
+      "Mountain-Eater",
+      "Left Hand of the Pirate King",
+      "Ya-san",
+      "Ya",
+      "Yamagurai"
+    ],
     "raca": "Humano",
     "altura": null,
     "origem": null,
@@ -561,6 +760,8 @@
   {
     "id": 52,
     "nome": "Gaimon",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 130,
     "origem": "East Blue",
@@ -578,6 +779,8 @@
   {
     "id": 56,
     "nome": "Kaya",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 169,
     "origem": "East Blue",
@@ -597,6 +800,17 @@
   {
     "id": 57,
     "nome": "Kuro",
+    "alcunhas": [
+      "Kuro dos Cem Planos",
+      "Cem Planos"
+    ],
+    "aliases": [
+      "Klahadore",
+      "Kurahadol",
+      "Kuro of the Hundred Plans",
+      "Capitão Kuro",
+      "Captain Kuro"
+    ],
     "raca": "Humano",
     "altura": 207,
     "origem": "East Blue",
@@ -616,6 +830,11 @@
   {
     "id": 59,
     "nome": "Ninjin",
+    "alcunhas": [],
+    "aliases": [
+      "Carrot",
+      "Cenoura"
+    ],
     "raca": "Humano",
     "altura": 127,
     "origem": "East Blue",
@@ -635,6 +854,12 @@
   {
     "id": 60,
     "nome": "Piiman",
+    "alcunhas": [],
+    "aliases": [
+      "Piman",
+      "Pepper",
+      "Pimentão"
+    ],
     "raca": "Humano",
     "altura": 120,
     "origem": "East Blue",
@@ -654,6 +879,11 @@
   {
     "id": 61,
     "nome": "Tamanegi",
+    "alcunhas": [],
+    "aliases": [
+      "Onion",
+      "Cebola"
+    ],
     "raca": "Humano",
     "altura": 124,
     "origem": "East Blue",
@@ -673,6 +903,19 @@
   {
     "id": 62,
     "nome": "Usopp",
+    "alcunhas": [
+      "God Usopp",
+      "Deus Usopp",
+      "Rei dos Atiradores"
+    ],
+    "aliases": [
+      "Sogeking",
+      "Sniper King",
+      "Rei dos Francotiradores",
+      "Usohachi",
+      "Usopp, o Deus",
+      "Ussop"
+    ],
     "raca": "Humano",
     "altura": 176,
     "origem": "East Blue",
@@ -694,6 +937,8 @@
   {
     "id": 63,
     "nome": "Merry",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": null,
     "origem": "East Blue",
@@ -713,6 +958,16 @@
   {
     "id": 64,
     "nome": "Jango",
+    "alcunhas": [
+      "Jango, o Hipnotizador",
+      "Jango, o Traidor"
+    ],
+    "aliases": [
+      "Jango the Turncoat",
+      "Jango the Hypnotist",
+      "Django",
+      "Jango, o Desertor"
+    ],
     "raca": "Humano",
     "altura": 207,
     "origem": "East Blue",
@@ -734,6 +989,10 @@
   {
     "id": 65,
     "nome": "Buchi",
+    "alcunhas": [],
+    "aliases": [
+      "Butchie"
+    ],
     "raca": "Humano",
     "altura": 216,
     "origem": "East Blue",
@@ -753,6 +1012,11 @@
   {
     "id": 66,
     "nome": "Sham",
+    "alcunhas": [],
+    "aliases": [
+      "Shamu",
+      "Siam"
+    ],
     "raca": "Humano",
     "altura": 201,
     "origem": "East Blue",
@@ -772,6 +1036,8 @@
   {
     "id": 69,
     "nome": "Banchina",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": null,
     "origem": "East Blue",
@@ -791,6 +1057,8 @@
   {
     "id": 70,
     "nome": "Johnny",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 186,
     "origem": "East Blue",
@@ -810,6 +1078,8 @@
   {
     "id": 71,
     "nome": "Yosaku",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 185,
     "origem": "East Blue",
@@ -829,6 +1099,16 @@
   {
     "id": 73,
     "nome": "Fullbody",
+    "alcunhas": [
+      "Punho de Ferro",
+      "Punhos de Ferro Duplos"
+    ],
+    "aliases": [
+      "Iron Fist",
+      "Ironfist Fullbody",
+      "Double Ironfist",
+      "Full Body"
+    ],
     "raca": "Humano",
     "altura": 184,
     "origem": "North Blue",
@@ -849,6 +1129,22 @@
   {
     "id": 76,
     "nome": "Sanji",
+    "alcunhas": [
+      "Perna Negra",
+      "Perna Preta"
+    ],
+    "aliases": [
+      "Vinsmoke Sanji",
+      "Black Leg",
+      "Black Leg Sanji",
+      "Mr. Prince",
+      "Mister Prince",
+      "Sanji Vinsmoke",
+      "Sangoro",
+      "San-goro",
+      "Soba Mask",
+      "Máscara de Soba"
+    ],
     "raca": "Humano",
     "altura": 180,
     "origem": "North Blue",
@@ -871,6 +1167,14 @@
   {
     "id": 77,
     "nome": "Zeff",
+    "alcunhas": [
+      "Perna Vermelha"
+    ],
+    "aliases": [
+      "Red Leg",
+      "Red-Leg Zeff",
+      "Zeff, o Perna Vermelha"
+    ],
     "raca": "Humano",
     "altura": 189,
     "origem": "East Blue",
@@ -891,6 +1195,16 @@
   {
     "id": 78,
     "nome": "Gin",
+    "alcunhas": [
+      "Homem-Demônio",
+      "Demônio"
+    ],
+    "aliases": [
+      "Gin the Man-Demon",
+      "Man-Demon",
+      "Kijin",
+      "Ghin"
+    ],
     "raca": "Humano",
     "altura": 186,
     "origem": "East Blue",
@@ -910,6 +1224,8 @@
   {
     "id": 81,
     "nome": "Patty",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 204,
     "origem": "East Blue",
@@ -929,6 +1245,15 @@
   {
     "id": 82,
     "nome": "Don Krieg",
+    "alcunhas": [
+      "Krieg, o Trapaceiro"
+    ],
+    "aliases": [
+      "Krieg",
+      "Foul Play Krieg",
+      "Foul Play",
+      "Don Crieg"
+    ],
     "raca": "Humano",
     "altura": 243,
     "origem": "East Blue",
@@ -948,6 +1273,8 @@
   {
     "id": 83,
     "nome": "Carne",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 171,
     "origem": "East Blue",
@@ -967,6 +1294,19 @@
   {
     "id": 85,
     "nome": "Dracule Mihawk",
+    "alcunhas": [
+      "Olhos de Falcão",
+      "Maior Espadachim do Mundo"
+    ],
+    "aliases": [
+      "Mihawk",
+      "Hawk Eyes",
+      "Hawk-Eye Mihawk",
+      "Hawkeye",
+      "World's Strongest Swordsman",
+      "Taka no Me",
+      "Drakul Mihawk"
+    ],
     "raca": "Humano",
     "altura": 198,
     "origem": null,
@@ -990,6 +1330,15 @@
   {
     "id": 86,
     "nome": "Pearl",
+    "alcunhas": [
+      "Muralha de Ferro",
+      "Parede de Ferro"
+    ],
+    "aliases": [
+      "Pearl the Iron Wall",
+      "Iron Wall",
+      "Paarl"
+    ],
     "raca": "Humano",
     "altura": 239,
     "origem": "East Blue",
@@ -1009,6 +1358,14 @@
   {
     "id": 91,
     "nome": "Arlong",
+    "alcunhas": [
+      "Arlong, a Serra"
+    ],
+    "aliases": [
+      "Arlong the Saw",
+      "Saw-Tooth Arlong",
+      "Saw Arlong"
+    ],
     "raca": "Homem-peixe",
     "altura": 263,
     "origem": "Grand Line",
@@ -1029,6 +1386,11 @@
   {
     "id": 93,
     "nome": "Chew",
+    "alcunhas": [],
+    "aliases": [
+      "Chu",
+      "Chuu"
+    ],
     "raca": "Homem-peixe",
     "altura": 257,
     "origem": "Grand Line",
@@ -1048,6 +1410,14 @@
   {
     "id": 94,
     "nome": "Hatchan",
+    "alcunhas": [
+      "Hachi"
+    ],
+    "aliases": [
+      "Hacchan",
+      "Hatchi",
+      "Octopus Hachi"
+    ],
     "raca": "Homem-peixe",
     "altura": 220,
     "origem": "Grand Line",
@@ -1069,6 +1439,10 @@
   {
     "id": 95,
     "nome": "Kuroobi",
+    "alcunhas": [],
+    "aliases": [
+      "Kuro Obi"
+    ],
     "raca": "Homem-peixe",
     "altura": 252,
     "origem": "Grand Line",
@@ -1088,6 +1462,11 @@
   {
     "id": 96,
     "nome": "Nezumi",
+    "alcunhas": [],
+    "aliases": [
+      "Capitão Nezumi",
+      "Captain Nezumi"
+    ],
     "raca": "Humano",
     "altura": 182,
     "origem": "East Blue",
@@ -1107,6 +1486,8 @@
   {
     "id": 97,
     "nome": "Nojiko",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 170,
     "origem": "East Blue",
@@ -1126,6 +1507,10 @@
   {
     "id": 98,
     "nome": "Genzo",
+    "alcunhas": [],
+    "aliases": [
+      "Genzou"
+    ],
     "raca": "Humano",
     "altura": 173,
     "origem": "East Blue",
@@ -1145,6 +1530,13 @@
   {
     "id": 101,
     "nome": "Momoo",
+    "alcunhas": [],
+    "aliases": [
+      "Moo Moo",
+      "Moomoo",
+      "Mo-Moo",
+      "Mohmoo"
+    ],
     "raca": "Vaca marinha",
     "altura": 3600,
     "origem": "Grand Line",
@@ -1165,6 +1557,12 @@
   {
     "id": 105,
     "nome": "Bell-mère",
+    "alcunhas": [],
+    "aliases": [
+      "Bellemere",
+      "Belle-mère",
+      "Bellmere"
+    ],
     "raca": "Humano",
     "altura": 186,
     "origem": "East Blue",
@@ -1185,6 +1583,11 @@
   {
     "id": 106,
     "nome": "Nako",
+    "alcunhas": [],
+    "aliases": [
+      "Dr. Nako",
+      "Doutor Nako"
+    ],
     "raca": "Humano",
     "altura": null,
     "origem": "East Blue",
@@ -1204,6 +1607,8 @@
   {
     "id": 109,
     "nome": "Bogard",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": null,
     "origem": null,
@@ -1223,6 +1628,17 @@
   {
     "id": 110,
     "nome": "Monkey D. Garp",
+    "alcunhas": [
+      "Garp, o Punho",
+      "Herói da Marinha"
+    ],
+    "aliases": [
+      "Garp",
+      "Garp the Fist",
+      "Hero of the Marines",
+      "Garp Punho de Ferro",
+      "Genkotsu no Garp"
+    ],
     "raca": "Humano",
     "altura": 287,
     "origem": "East Blue",
@@ -1246,6 +1662,11 @@
   {
     "id": 112,
     "nome": "Brannew",
+    "alcunhas": [],
+    "aliases": [
+      "Bran New",
+      "Brandnew"
+    ],
     "raca": "Humano",
     "altura": 190,
     "origem": "Grand Line",
@@ -1265,6 +1686,8 @@
   {
     "id": 118,
     "nome": "Tashigi",
+    "alcunhas": [],
+    "aliases": [],
     "raca": "Humano",
     "altura": 170,
     "origem": "East Blue",
@@ -1288,6 +1711,10 @@
   {
     "id": 120,
     "nome": "Ipponmatsu",
+    "alcunhas": [],
+    "aliases": [
+      "Ippon Matsu"
+    ],
     "raca": "Humano",
     "altura": 157,
     "origem": "East Blue",
@@ -1307,6 +1734,15 @@
   {
     "id": 122,
     "nome": "Smoker",
+    "alcunhas": [
+      "Caçador Branco"
+    ],
+    "aliases": [
+      "White Hunter",
+      "White Chase",
+      "Smoker, o Caçador Branco",
+      "Shirogari"
+    ],
     "raca": "Humano",
     "altura": 209,
     "origem": "Grand Line",
@@ -1330,6 +1766,16 @@
   {
     "id": 126,
     "nome": "Monkey D. Dragon",
+    "alcunhas": [
+      "Dragão, o Revolucionário",
+      "Pior Criminoso do Mundo"
+    ],
+    "aliases": [
+      "Dragon",
+      "Dragon the Revolutionary",
+      "World's Worst Criminal",
+      "O Revolucionário"
+    ],
     "raca": "Humano",
     "altura": 256,
     "origem": "East Blue",
